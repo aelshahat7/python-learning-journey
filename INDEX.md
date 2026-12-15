@@ -1,7 +1,7 @@
-# Verified Submissions Index
+# Submissions Index
 
 1. `01_ecommerce_management/ecommerce_management_system.py` — latest accepted full E-Commerce Management System submission.
-2. `02_elzero_file_handling/Python/assign.py` — combined accepted solution for all four Elzero File Handling assignment parts.
+2. `02_File_handling/Python/assign.py` — combined accepted solution for all four Elzero File Handling assignment parts.
 3. `03_small_verified_exercises/read_file_counts.py` — independently written file-reading and counting exercise.
 4. `04_recursive_power_calculator/`: uploaded recursion exercise.
 5. `05_smart_order_processor/`: uploaded function-composition exercise.

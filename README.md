@@ -15,9 +15,9 @@ A dictionary-based store project containing:
 - `get_sales_report`: summarizes orders and successful sales.
 
 
-## 2. File Handling Assignment (Lessons 65–68)
+## 2. File Handling Assignment 
 
-Path: `02file_handling/Python/assign.py`
+Path: `02_file_handling/Python/assign.py`
 
 The script combines the four accepted parts of the same assignment in the order they were completed:
 
