@@ -2,6 +2,8 @@
 
 This repository keeps the learner's successful Python submissions only. 
 
+## 1. Ecommerce Management System
+
 Path: `01_ecommerce_management/ecommerce_management_system.py`
 
 A dictionary-based store project containing:
