@@ -34,21 +34,21 @@ Path: `03_small_verified_exercises/read_file_counts.py`
 
 A short independent exercise written during the final review to read a file and count its lines, words, and lowercase `l` characters.
 
-Recursive Power Calculator
-`03_recursive_power_calculator/recursive_power_calculator.py`
+## 4. Recursive Power Calculator
+`04_recursive_power_calculator/recursive_power_calculator.py`
 
 A recursion exercise supporting positive, zero, and negative integer exponents for valid bases. A zero base with a negative exponent is undefined and raises `ZeroDivisionError`.
 
-## 4. Smart Order Processor
-`04_smart_order_processor/smart_order_processor.py`
+## 5. Smart Order Processor
+`05_smart_order_processor/smart_order_processor.py`
 
 A function-composition exercise using `*args` and `**kwargs` to:
 - Detect products without a supplied price.
 - Calculate order totals.
 - Preserve repeated products in the order total.
 
-## 5. Expenses Calculator
-`05_expenses_calculator/expenses_calculator.py`
+## 6. Expenses Calculator
+`06_expenses_calculator/expenses_calculator.py`
 
 A small dictionary-based expense tracker with functions to:
 - Add expenses.
