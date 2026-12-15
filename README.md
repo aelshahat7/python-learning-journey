@@ -1,8 +1,6 @@
-# Verified Python Learning Projects
+# Python Learning Projects
 
-This repository keeps the learner's successful Python submissions only. Failed drafts and incomplete attempts have been excluded.
-
-## 1. E-Commerce Management System
+This repository keeps the learner's successful Python submissions only. 
 
 Path: `01_ecommerce_management/ecommerce_management_system.py`
 
@@ -14,11 +12,10 @@ A dictionary-based store project containing:
 - `get_inventory_report`: summarizes product count, stock quantity, out-of-stock products, and stock value.
 - `get_sales_report`: summarizes orders and successful sales.
 
-This is the learner's latest full submitted version that was reviewed as correct for the assignment requirements at that stage. It intentionally retains the submitted design that uses the global `orders` and `inventory` variables in parts of the program.
 
-## 2. Elzero File Handling Assignment (Lessons 65–68)
+## 2. File Handling Assignment (Lessons 65–68)
 
-Path: `02_elzero_file_handling/Python/assign.py`
+Path: `02file_handling/Python/assign.py`
 
 The script combines the four accepted parts of the same assignment in the order they were completed:
 
@@ -35,8 +32,30 @@ Path: `03_small_verified_exercises/read_file_counts.py`
 
 A short independent exercise written during the final review to read a file and count its lines, words, and lowercase `l` characters.
 
-## Important notes
+Recursive Power Calculator
+`03_recursive_power_calculator/recursive_power_calculator.py`
 
-- The file-handling script is assembled from the learner's accepted code snippets in their correct execution order. The redundant first creation of `txt1.txt` was omitted because the loop already creates that file.
-- The corrected newline literals (`"\n"`) are used in the append task, matching the corrected code shown later in the learner's editor.
-- The archive does not include earlier projects such as Expense Manager, the separate Inventory Manager, Sales Report Generator, Order Management exercises, or recursion/function practice. Those projects are mentioned in the learning history, but their complete original source code is not available in the current accessible record. Their code has not been fabricated or attributed to the learner.
+A recursion exercise supporting positive, zero, and negative integer exponents for valid bases. A zero base with a negative exponent is undefined and raises `ZeroDivisionError`.
+
+## 4. Smart Order Processor
+`04_smart_order_processor/smart_order_processor.py`
+
+A function-composition exercise using `*args` and `**kwargs` to:
+- Detect products without a supplied price.
+- Calculate order totals.
+- Preserve repeated products in the order total.
+
+## 5. Expenses Calculator
+`05_expenses_calculator/expenses_calculator.py`
+
+A small dictionary-based expense tracker with functions to:
+- Add expenses.
+- Calculate the total.
+- Search for an expense.
+- Delete an expense.
+
+
+## Notes
+
+These are learning-stage projects, not production-ready software. The source files are retained as the learner's reviewed submissions; this repository does not claim production hardening, comprehensive input validation, or packaging as installable applications.
+
