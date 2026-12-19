@@ -6,3 +6,4 @@
 4. `04_recursive_power_calculator/`: uploaded recursion exercise.
 5. `05_smart_order_processor/`: uploaded function-composition exercise.
 6. `06_expenses_calculator/`: uploaded expense tracker.
+7. `07_pharmacy_sales_analyzer/sales_analyzer.py` — pharmacy sales analysis using built-in functions, delivery-status checks, slicing, and formatted output.
