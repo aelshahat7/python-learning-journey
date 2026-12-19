@@ -1,4 +1,4 @@
-    products = {
+products = {
         "Panadol": {
             "price": 35,
             "stock": 20
@@ -17,9 +17,9 @@
         }
     }
 
-    sales = []
+sales = []
 
-    def display_inventory(products):
+def display_inventory(products):
         header=["PHARMACY INVENTORY".center(40, "=")+"\n"]
         for name, details in products.items():
             if details["stock"]==0:
@@ -32,4 +32,4 @@
                     f"Stock: {details["stock"]}\n"
                     f"Status: {status}" + "\n") 
         return "\n".join(header)
-    print(display_inventory(products))
+print(display_inventory(products))
