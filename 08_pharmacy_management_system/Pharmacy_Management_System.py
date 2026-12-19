@@ -59,7 +59,7 @@ print(search_product(products, "Nivea"))
 # print(add_product(products, "Panadol", 40, 10))
 # print(products["Panadol"])
 # print(add_product(products, "Panadol", -10, 5))
-# print(products["Panadol"])
+# print(products["Panadol"])it 
         
     
-# print(display_inventory(products))
+# print(display_inventory(products))5
