@@ -35,6 +35,7 @@ def display_inventory(products):
                     f"Status: {status}" + "\n") 
         return "\n".join(header)
     
+    
 def add_product(products, name, price, stock):
     if price<=0:
         return False
@@ -54,12 +55,55 @@ def search_product(products, name):
             return products[name]
         
     return "Product Not Found"
+
+def sell_product(products, sales, name, quantity):
+    if name not in products:
+        return "Product Is Not Available"
+    elif quantity <= 0:
+            return "Invalid Amount"
+    elif quantity > products[name]["stock"]:
+        return "Not Enough Amount"
+    products[name]["stock"]-=quantity
+    total=quantity*products[name]["price"]
+    sales.append({
+    "product": name,
+    "quantity": quantity,
+    "unit_price": products[name]["price"],
+    "total": total
+    })
+    return f"Order Placed Successfully, Total={total}"
+
+def get_sales_report(sales):
+    total_sales=0
+    order_values=[]
+    if len(sales)==0:
+        return {"Message" : "No Sales Orders At The Moment !"}
+    for order in sales:
+        total_sales+=order["total"]
+        order_values.append(order["total"])       
+    highest=max(order_values)
+    lowest=min(order_values)
+    average=total_sales/len(sales)
+    return {"Orders Number" : len(sales),
+            "Total Sales" : total_sales,
+            "Average per Ticket" : average,
+            "Highest Order" : highest,
+            "Lowest Order" : lowest}
+print(get_sales_report(sales))
+print(sell_product(products, sales, "Panadol", 2))        
+print(sell_product(products, sales, "Shampoo", 2))        
+print(get_sales_report(sales))
+# print(sell_product(products, sales, "Panadol", 2))
+# print(sales)
+# print(products)
+        
+    
 # print(search_product(products, "Shampoo"))
-print(search_product(products, "Nivea"))
+# print(search_product(products, "Nivea"))
 # print(add_product(products, "Panadol", 40, 10))
 # print(products["Panadol"])
 # print(add_product(products, "Panadol", -10, 5))
 # print(products["Panadol"])it 
         
-    
-# print(display_inventory(products))5
+
+# print(display_inventory(products))
