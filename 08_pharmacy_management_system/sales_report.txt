@@ -1,0 +1,5 @@
+Orders Number : 2
+Total Sales : 310
+Average per Ticket : 155.0
+Highest Order : 240
+Lowest Order : 70
