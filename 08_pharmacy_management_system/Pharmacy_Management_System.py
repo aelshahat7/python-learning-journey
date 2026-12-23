@@ -149,7 +149,15 @@ while True:
     elif choice=="1":
         print(display_inventory(products))
     elif choice=="2":
-        print("Add Product")
+        name=input("Enter Product Name: ")
+        price=input("Enter Product Price: ")
+        price=int(price)
+        stock=input("Enter Stock Amount: ")
+        stock=int(stock)
+        if add_product(products, name, price, stock):
+            print(f"Product {name} added successfully!")
+        else:
+            print(f"Error: {name} is not added")
     elif choice=="3":
         print("Search Product")
     elif choice=="4":
