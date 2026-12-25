@@ -98,7 +98,7 @@ def get_inventory_report(products):
         if products[product]["stock"]==0:
             zero_stock.append(product)
     return {"Total Products": len(products),
-            "Total Units Available":total_units_no,
+            "Net Units Available":total_units_no,
             "Out Of Stock Products" : len(zero_stock),
             "Net Inventory Price": total_price
             }
@@ -159,58 +159,19 @@ while True:
         else:
             print(f"Error: {name} is not added")
     elif choice=="3":
-        print("Search Product")
+        print(search_product(products,input("Enter Product Name: ")))
     elif choice=="4":
-        print("Sell Product")
+        name=input("Enter Product Name: ")
+        quantity=int(input("Enter The Amount :"))
+        print(sell_product(products, sales, name, quantity))    
     elif choice=="5":
-        print("Sales Report")
+        print(get_sales_report(sales))
     elif choice=="6":
-        print("Inventory Report")
+        print(get_inventory_report(products))
     elif choice=="7":
-        print("Save Sales Report")
+        print(save_sales_report(sales))
     elif choice=="8":
-        print("Read Sales Report")
+       print(read_sales_report())
     else:
         print(f"Invalid Choice: {choice}")
 print("Thank You For Using Pharmacy Management System!")    
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-# print(sell_product(products, sales, "Panadol", 2))        
-# print(sell_product(products, sales, "Shampoo", 2))    
-# print(save_sales_report(sales))
-# print(sell_product(products, sales, "Panadol", 2))        
-# print(sell_product(products, sales, "Shampoo", 2))    
-# print(save_sales_report(sales))
-    
-# print(get_inventory_report(products))
-# print(get_sales_report(sales))
-       
-# print(get_sales_report(sales))
-# print(sell_product(products, sales, "Panadol", 2))
-# print(sales)
-# print(products)
-        
-    
-# print(search_product(products, "Shampoo"))
-# print(search_product(products, "Nivea"))
-# print(add_product(products, "Panadol", 40, 10))
-# print(products["Panadol"])
-# print(add_product(products, "Panadol", -10, 5))
-# print(products["Panadol"])it 
-        
-
-# print(display_inventory(products))
