@@ -11,6 +11,7 @@ This repository keeps the learner's successful Python submissions only.
 5. [Smart Order Processor](05_smart_order_processor/smart_order_processor.py)
 6. [Expenses Calculator](06_expenses_calculator/expenses_calculator.py)
 7. [Pharmacy Sales Analyzer](07_pharmacy_sales_analyzer/sales_analyzer.py)
+8. [Pharmacy Management System](08_pharmacy_management_system/Pharmacy_Management_System.py)
 
 ## 1. Ecommerce Management System
 
@@ -81,6 +82,19 @@ A function-based sales analysis exercise using Python built-in functions and fil
 - Uses `bin()` to represent the order count in binary and `id()` to inspect the sales list identity.
 - Uses `slice()` to select sales at indexes 0, 2, and 4.
 - Uses `range()` and `print()` formatting parameters to display numbered sales entries.
+
+## 8. Pharmacy Management System
+
+Path: `08_pharmacy_management_system/Pharmacy_Management_System.py`
+
+An interactive, dictionary- and list-based pharmacy management project with a menu-driven interface:
+
+- Displays the product inventory and stock status.
+- Adds new products or updates existing product prices and quantities.
+- Searches for products by name.
+- Processes sales, checks available stock, deducts sold quantities, and records orders.
+- Generates sales and inventory reports.
+- Saves the sales report to `sales_report.txt` and reads the saved report.
 
 ## Notes
 
