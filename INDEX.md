@@ -7,3 +7,4 @@
 5. `05_smart_order_processor/`: uploaded function-composition exercise.
 6. `06_expenses_calculator/`: uploaded expense tracker.
 7. `07_pharmacy_sales_analyzer/sales_analyzer.py` — pharmacy sales analysis using built-in functions, delivery-status checks, slicing, and formatted output.
+8. `08_pharmacy_management_system/Pharmacy_Management_System.py` — interactive pharmacy management system with inventory management, product search, sales processing, reports, and sales-report file handling.
