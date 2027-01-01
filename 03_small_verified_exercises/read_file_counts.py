@@ -1,15 +1,17 @@
+"""Read a text file and print its line, word, and character counts."""
+
 import os
 
+
 file_path = os.path.join(os.path.dirname(__file__), "txt1.txt")
-my_file = open(file_path, "r")
-content = my_file.read()
+
+with open(file_path, "r", encoding="utf-8") as my_file:
+    content = my_file.read()
 
 lines = content.splitlines()
 print(len(lines))
 
-text = content.split()
-print(len(text))
+words = content.split()
+print(len(words))
 
 print(content.count("l"))
-
-my_file.close()
