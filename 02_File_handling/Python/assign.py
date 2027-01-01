@@ -1,4 +1,7 @@
+"""Create, append to, inspect, and delete assignment text files."""
+
 import os
+
 
 # Task 1: Create 50 text files
 print(os.getcwd())
@@ -14,39 +17,33 @@ for number in range(1, 51):
         file_name = f"txt{number}.txt"
 
     file_path = os.path.join(folder_path, file_name)
-    my_file = open(file_path, "w")
-
-    if number != 25:
-        my_file.write(f"Elzero Web School => {number}")
-
-    my_file.close()
+    with open(file_path, "w", encoding="utf-8") as my_file:
+        if number != 25:
+            my_file.write(f"Elzero Web School => {number}")
 
 print(len(os.listdir(folder_path)))
 
 # Task 2: Append 50 lines to txt1.txt
 file_path = os.path.join(folder_path, "txt1.txt")
-my_file = open(file_path, "a")
-my_file.write("\n")
+with open(file_path, "a", encoding="utf-8") as my_file:
+    my_file.write("\n")
 
-for number in range(1, 51):
-    my_file.write("Appended => Elzero Web School\n")
-
-my_file.close()
+    for _ in range(50):
+        my_file.write("Appended => Elzero Web School\n")
 
 # Task 3: Read and analyze txt1.txt
 file_path = os.path.join(folder_path, "txt1.txt")
-my_file = open(file_path, "r")
-content = my_file.read()
-my_file.close()
+with open(file_path, "r", encoding="utf-8") as my_file:
+    content = my_file.read()
 
 lines = content.splitlines()
 print(f"Number of lines is {len(lines)}")
 
-text = content.split()
-print(f"Number of Word is {len(text)}")
+words = content.split()
+print(f"Number of Word is {len(words)}")
 
-length = content.replace(" ", "").replace("\n", "")
-print(f"Number Of Chars Is => {len(length)}")
+content_without_spaces = content.replace(" ", "").replace("\n", "")
+print(f"Number Of Chars Is => {len(content_without_spaces)}")
 
 print(f'Number Of "l" Char Is => {content.count("l")}')
 
