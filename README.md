@@ -11,7 +11,7 @@ This repository keeps the learner's successful Python submissions only.
 5. [Smart Order Processor](05_smart_order_processor/smart_order_processor.py)
 6. [Expenses Calculator](06_expenses_calculator/expenses_calculator.py)
 7. [Pharmacy Sales Analyzer](07_pharmacy_sales_analyzer/sales_analyzer.py)
-8. [Pharmacy Management System](08_pharmacy_management_system/Pharmacy_Management_System.py)
+8. [Pharmacy Management System](08_pharmacy_management_system/pharmacy_management_system.py)
 
 ## 1. Ecommerce Management System
 
@@ -85,7 +85,7 @@ A function-based sales analysis exercise using Python built-in functions and fil
 
 ## 8. Pharmacy Management System
 
-Path: `08_pharmacy_management_system/Pharmacy_Management_System.py`
+Path: `08_pharmacy_management_system/pharmacy_management_system.py`
 
 An interactive, dictionary- and list-based pharmacy management project with a menu-driven interface:
 
