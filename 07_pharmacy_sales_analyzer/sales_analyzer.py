@@ -5,20 +5,19 @@ sales = [120, 250, 400, 150, 80]
 delivery_status = [True, False, True, True, False]
 
 
-def sales_analyzer(sales_data, delivery_status):
+def sales_analyzer(sales_data, status_data):
     """Calculate sales metrics and summarize the delivery completion rate."""
     total_sales = sum(sales_data)
     mean = round(total_sales / len(sales_data), 2)
     highest = max(sales_data)
     lowest = min(sales_data)
-    margin = abs(highest - lowest)
     mean_square = pow(mean, 2)
 
-    if all(delivery_status):
+    if all(status_data):
         delivery_result = "100% achieved"
-    elif any(delivery_status):
+    elif any(status_data):
         delivery_percentage = (
-            delivery_status.count(True) / len(delivery_status)
+            status_data.count(True) / len(status_data)
         ) * 100
         delivery_result = f"{delivery_percentage}% achieved"
     else:
@@ -39,7 +38,7 @@ def sales_analyzer(sales_data, delivery_status):
         "Average per Ticket": mean,
         "Highest Ticket": highest,
         "Lowest Ticket": lowest,
-        "Difference between Highest and Lowest": margin,
+        "Difference between Highest and Lowest": abs(highest - lowest),
         "Average Squared": mean_square,
         "Delivery Status": delivery_result,
         "Orders Count in Binary": orders_in_binary,
