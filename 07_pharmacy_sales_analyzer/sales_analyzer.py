@@ -1,13 +1,16 @@
+"""Analyze pharmacy sales and delivery results."""
+
 sales = [120, 250, 400, 150, 80]
 
 delivery_status = [True, False, True, True, False]
 
 
-def sales_analyzer(sales, delivery_status):
-    total_sales = sum(sales)
-    mean = round(total_sales / len(sales), 2)
-    highest = max(sales)
-    lowest = min(sales)
+def sales_analyzer(sales_data, delivery_status):
+    """Calculate sales metrics and summarize the delivery completion rate."""
+    total_sales = sum(sales_data)
+    mean = round(total_sales / len(sales_data), 2)
+    highest = max(sales_data)
+    lowest = min(sales_data)
     margin = abs(highest - lowest)
     mean_square = pow(mean, 2)
 
@@ -21,15 +24,14 @@ def sales_analyzer(sales, delivery_status):
     else:
         delivery_result = "None delivered"
 
-    orders_in_binary = bin(len(sales))
-    sales_list_id = id(sales)
+    orders_in_binary = bin(len(sales_data))
+    sales_list_id = id(sales_data)
 
     selected_slice = slice(0, 5, 2)
-    sampled_sales = sales[selected_slice]
+    sampled_sales = sales_data[selected_slice]
 
-    order_numbers = range(len(sales))
-    for number in order_numbers:
-        print(number + 1, f"{sales[number]} LE", sep=" : ", end=" | ")
+    for number, sale in enumerate(sales_data, start=1):
+        print(number, f"{sale} LE", sep=" : ", end=" | ")
     print()
 
     return {
