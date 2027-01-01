@@ -155,6 +155,17 @@ def read_sales_report():
     return sales_report
 
 
+def add_product_from_input():
+    """Prompt for product details and add the product to the inventory."""
+    name = input("Enter Product Name: ")
+    price = int(input("Enter Product Price: "))
+    stock = int(input("Enter Stock Amount: "))
+    if add_product(products, name, price, stock):
+        print(f"Product {name} added successfully!")
+    else:
+        print(f"Error: {name} is not added")
+
+
 def main():
     """Run the interactive pharmacy management menu."""
     user_menu = """
@@ -183,13 +194,7 @@ def main():
         if choice == "1":
             print(display_inventory(products))
         elif choice == "2":
-            name = input("Enter Product Name: ")
-            price = int(input("Enter Product Price: "))
-            stock = int(input("Enter Stock Amount: "))
-            if add_product(products, name, price, stock):
-                print(f"Product {name} added successfully!")
-            else:
-                print(f"Error: {name} is not added")
+            add_product_from_input()
         elif choice == "3":
             product_name = input("Enter Product Name: ")
             print(search_product(products, product_name))
