@@ -1,31 +1,41 @@
-expenses={}
-def add_expenses(expenses, **items):
+"""Store, search, delete, and total a collection of expenses."""
+
+expenses = {}
+
+
+def add_expenses(expenses_data, **items):
+    """Add or update expense entries and return the updated dictionary."""
     for item, cost in items.items():
-        expenses[item]=cost
-    return expenses
+        expenses_data[item] = cost
+    return expenses_data
 
-def get_total(expenses):
 
-    return sum(expenses.values())
+def get_total(expenses_data):
+    """Return the sum of all expense values."""
+    return sum(expenses_data.values())
 
-def search_expense(expenses, name):
-        if name in expenses:
-            return expenses[name]
-        else:
-            return "Not Found"
-def delete_expense(expenses, name):
-    if name  in expenses:
-        del expenses[name]
+
+def search_expense(expenses_data, name):
+    """Return an expense amount, or 'Not Found' when the name is absent."""
+    if name in expenses_data:
+        return expenses_data[name]
+    return "Not Found"
+
+
+def delete_expense(expenses_data, name):
+    """Delete an expense and return True, or return 'Not Found'."""
+    if name in expenses_data:
+        del expenses_data[name]
         return True
-    else:
-        return "Not Found"
+    return "Not Found"
+
 
 # Add 3 expenses
 add_expenses(
     expenses,
     Food=150,
     Transport=50,
-    Internet=300
+    Internet=300,
 )
 
 # Print all expenses
@@ -45,5 +55,3 @@ print(delete_expense(expenses, "Transport"))
 
 # Print total after deletion
 print(get_total(expenses))
-        
-    
